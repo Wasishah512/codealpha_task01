@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Flashcard Quiz",
+    "slug": "flashcard-quiz-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#7C3AED"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.flashcardquiz"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#7C3AED"
+      },
+      "package": "com.yourname.flashcardquiz"
+    }
+  }
+}
