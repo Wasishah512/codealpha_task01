@@ -41,7 +41,7 @@ export default function AddCardScreen({ navigation }) {
         {/* Header */}
         <View style={styles.header}>
           <TouchableOpacity style={styles.backBtn} onPress={() => navigation.goBack()}>
-            <Ionicons name="chevron-back" size={20} color="#C4B5FD" />
+           
             <Text style={styles.backText}>Back</Text>
           </TouchableOpacity>
           <Text style={styles.headerTitle}>New Card</Text>
@@ -101,7 +101,7 @@ export default function AddCardScreen({ navigation }) {
             </View>
 
             <TouchableOpacity style={styles.addBtn} onPress={handleAdd}>
-              <Ionicons name="add-circle-outline" size={20} color="#fff" />
+              
               <Text style={styles.addBtnText}>Add Flashcard</Text>
             </TouchableOpacity>
 

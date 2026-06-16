@@ -82,11 +82,11 @@ export default function QuizScreen({ navigation }) {
       {/* Header */}
       <View style={styles.header}>
         <TouchableOpacity style={styles.backBtn} onPress={() => navigation.goBack()}>
-          <Ionicons name="chevron-back" size={20} color="#C4B5FD" />
+          
           <Text style={styles.backText}>Back</Text>
         </TouchableOpacity>
         <TouchableOpacity style={styles.addBtn} onPress={() => navigation.navigate('AddCard')}>
-          <Ionicons name="add" size={16} color="#fff" />
+         
           <Text style={styles.addBtnText}>Add Card</Text>
         </TouchableOpacity>
       </View>
@@ -145,17 +145,17 @@ export default function QuizScreen({ navigation }) {
         {isFlipped ? (
           <View style={styles.resultRow}>
             <TouchableOpacity style={[styles.resultBtn, styles.wrongBtn]} onPress={handleIncorrect}>
-              <Ionicons name="close" size={18} color="#DC2626" />
+              
               <Text style={styles.wrongText}>Got it Wrong</Text>
             </TouchableOpacity>
             <TouchableOpacity style={[styles.resultBtn, styles.correctBtn]} onPress={handleCorrect}>
-              <Ionicons name="checkmark" size={18} color="#059669" />
+              
               <Text style={styles.correctText}>Got it Right</Text>
             </TouchableOpacity>
           </View>
         ) : (
           <TouchableOpacity style={styles.showBtn} onPress={flipCard}>
-            <Ionicons name="eye-outline" size={18} color="#fff" />
+      
             <Text style={styles.showBtnText}>Show Answer</Text>
           </TouchableOpacity>
         )}
@@ -167,12 +167,12 @@ export default function QuizScreen({ navigation }) {
             onPress={goPrev}
             disabled={index === 0}
           >
-            <Ionicons name="arrow-back" size={16} color={index === 0 ? '#DDD6FE' : '#7C3AED'} />
+            {/* <Ionicons name="arrow-back" size={16} color={index === 0 ? '#DDD6FE' : '#7C3AED'} /> */}
             <Text style={[styles.navBtnText, index === 0 && { color: '#DDD6FE' }]}>Previous</Text>
           </TouchableOpacity>
           <TouchableOpacity style={styles.navBtn} onPress={goNext}>
             <Text style={styles.navBtnText}>{index === total - 1 ? 'Finish' : 'Next'}</Text>
-            <Ionicons name="arrow-forward" size={16} color="#7C3AED" />
+            {/* <Ionicons name="arrow-forward" size={16} color="#7C3AED" /> */}
           </TouchableOpacity>
         </View>
       </View>
